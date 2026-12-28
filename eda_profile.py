@@ -1,8 +1,9 @@
+from pathlib import Path
 import pandas as pd
 import numpy as np
 import json
 
-DATA_PATH = r"C:\Users\DELL\Desktop\european_banking_churn\data\European_Bank.csv"
+DATA_PATH = Path(__file__).resolve().parent / "data" / "European_Bank.csv"
 df = pd.read_csv(DATA_PATH)
 
 print("=== SHAPE ===")
